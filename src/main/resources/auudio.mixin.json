@@ -14,7 +14,7 @@
   "injectors": {
     "defaultRequire": 1
   },
-  "refmap": "auudio.mixin-refmap.json",
+  "refmap": "auudio-refmap.json",
   "plugin": "de.keksuccino.auudio.mixin.AuudioMixinPlugin",
   "minVersion": "0.8"
 }
