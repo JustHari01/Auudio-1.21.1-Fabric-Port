@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "auudio",
+  "version": "${version}",
+  "name": "Auudio",
+  "description": "Unofficial Fabric 1.21.1 port of the Auudio client audio library.",
+  "environment": "client",
+  "authors": [
+    "Keksuccino"
+  ],
+  "contributors": [],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Auudio-1.21.1-Fabric-Port"
+  },
+  "license": "MIT",
+  "entrypoints": {
+    "main": [
+      "de.keksuccino.auudio.Auudio"
+    ],
+    "client": [],
+    "server": []
+  },
+  "mixins": [
+    "auudio.mixin.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}
