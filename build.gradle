@@ -16,3 +16,10 @@ processResources {
 tasks.withType(JavaCompile).configureEach { options.release = 21; options.encoding = 'UTF-8' }
 java { withSourcesJar() }
 jar { from('LICENSE') }
+
+tasks.register('soundLocationSmokeTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'de.keksuccino.auudio.SoundLocationSmokeTest'
+}
+check.dependsOn soundLocationSmokeTest
