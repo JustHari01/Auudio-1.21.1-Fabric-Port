@@ -23,3 +23,10 @@ tasks.register('soundLocationSmokeTest', JavaExec) {
     mainClass = 'de.keksuccino.auudio.SoundLocationSmokeTest'
 }
 check.dependsOn soundLocationSmokeTest
+
+dependencies {
+    testImplementation 'net.fabricmc:fabric-loader-junit:0.16.14'
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.10.2'
+}
+test { useJUnitPlatform() }
